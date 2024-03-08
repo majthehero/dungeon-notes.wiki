@@ -173,6 +173,7 @@ V jezeru Kaltze so gigantski somi zobatci. Junaki so ujeli enega 300kg, ki so ga
 
   Ker ga je preklel Levistas, bo tudi proti lastnim prepričanjem pomagal njegovim agentom.
 </details>
+
 - **Teta Vela Fruhtenlajben** je vilinka, stara, čarovnica zdravilka. Živi na obrobju mesta.
 
 #### Blak Kastl, trdnjava junakov
