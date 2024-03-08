@@ -16,7 +16,7 @@ Dežela Špiglzal je postala še temnejša, mrzla, nevarna in turobna. Kmalu so 
 
 ## Zemljevid
 
-![Špiglzal Map](https://1drv.ms/i/s!ApCkNlnz4e2oh4IfLwxHq2LtVaiATQ?e=aGSlmd)
+![Špiglzal Map](https://onedrive.live.com/embed?resid=A8EDE1F35936A490%21114975&authkey=%21AN1UvOBSz7Niiko&width=1024)
 
 Mesta pionirjev:
 
