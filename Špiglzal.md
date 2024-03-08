@@ -109,6 +109,8 @@ Dvergarski trgovka, ki vodi karavano Torgg med Podtemo in mesti Špiglzala. Sefe
 
 ### Vindštil
 
+![Vindštil Map](https://onedrive.live.com/embed?resid=A8EDE1F35936A490%21115608&authkey=%21AP4JJee5RBkWh8M&width=1024)
+
 Mesto v gozdu, najmlajše izmed Špiglzalških naselij, ampak tudi največje. Tukaj ljudje kuhajo oglje, lovijo gorsko živad in sekajo pragozd.
 
 - *Lepa Koča*: **Bromilda Hilfniks** kuha in streže, gostilno vodi njen mož, **Rajzig Hilfniks**. On je v mladosti obogatel s trgovanjem Šardalina v kraljestvo. Bromilda je bilo dolgo sestra v *Baziliki Sv. Hermanusa*, dokler se ni nanjo spravil Brat Primarij Hermanov, ko mu je še stal. Potem je šla v izgon.
@@ -145,6 +147,8 @@ Jama, kjer kultisti in dvergarji skrivajo šardalin pred transportom v Podtemo. 
 Švercluknjo uporabljajo Karavana Torgg in dvergarji.
 
 ### Fort Kalt
+
+![Fort Kalt Map](https://onedrive.live.com/embed?resid=A8EDE1F35936A490%21115606&authkey=%21AKjl7K0ZTdv5XrA&width=1024)
 
 Lepša lokacija, bolj bogati rudniki in bolj severno stoječe mesto. Kmalu po ustanovitvi je bilo obzidano, v sredini pa postavljena velika in bogata cerkev.
 
@@ -191,6 +195,8 @@ Na zahodni obali jezera Kaltze je koča, kjer so junaki našli artefakt magični
 Tukaj so junaki prvič videli velikana v divjini, in ga prepričali, da je odšel stran.
 
 ### Stolp Abymbra
+
+![Abymbra](https://onedrive.live.com/embed?resid=A8EDE1F35936A490%21115602&authkey=%21AE0LnZXFLv376iE&width=660)
 
 Je v resnici starodaven vhod v podzemlje, ki so ga postavili škrati v davnih časih Netherskega imperija. Tukaj pogosto bivajo karavane iz Podteme, dvergarji in nevarne stvari.
 
