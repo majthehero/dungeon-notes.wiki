@@ -200,7 +200,9 @@ Tukaj so junaki prvič videli velikana v divjini, in ga prepričali, da je odše
 
 Je v resnici starodaven vhod v podzemlje, ki so ga postavili škrati v davnih časih Netherskega imperija. Tukaj pogosto bivajo karavane iz Podteme, dvergarji in nevarne stvari.
 
+<details><summary>DM</summary>
 Ker je pred kratkim nekdo razbil vloženo mindflayer ličinko, so  nižji nivoji in cesta v temo kolonizirani. Tukaj so predvsem svirneblinflayerji/mozgrizkeni in gnomflayerji. Če jih junaki ne bodo iztrebili, bo to še problem - imajo strateško lokacijo, materiale in znanje.
+</summary>
 
 ### Altšpijk
 
