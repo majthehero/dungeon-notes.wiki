@@ -74,23 +74,33 @@ Odkar ni več dneva, pošilja odposlance, ki zahtevajo žrtev toplote. Na njegov
 
 ### Levistas, v led ujeti
 
-Zlodej 5. kroga, Princ Stygie, ujet v ledu. Levistas išče pomoč, da raztegne svoj ledeni zapor prek Materialnega sveta.
+Zlodej 5. kroga, Princ Stygie, ujet v ledu. 
+
+<details>
+  <summary>DM</summary>
+Levistas išče pomoč, da raztegne svoj ledeni zapor prek Materialnega sveta.
+</details>
 
 ### Ledena devica Auril
 
-Warlock Levistasa, sicer nekoč prebivalka Fort Kalt. Njena moč je povezana z mrazom in ledom, vir pa je portal, ki ga še odpira v ruševinah Altšpika. Tam so škratje kopali pregloboko in našli portal naravnost v ledeni zapor Levistasa. 
+<details>
+<summary>Njena moč je povezana z mrazom in ledom. </summary>
+Warlock Levistasa, sicer nekoč prebivalka Fort Kalt. Vir njene moči je portal, ki ga še odpira v ruševinah Altšpika. Tam so škratje kopali pregloboko in našli portal naravnost v ledeni zapor Levistasa. 
 
 Izginila pred nekaj leti, ko ji je bilo je 13 let. Levistas ji je dal moči nad mrazom, da je ne zebe več. Bolehna Anita Rudar je namreč trpela za zmajskimi kozami.
 
 Rothseer ji bo trn v peti, ker je drug warlock Levistasa. Levistas sicer potrebuje oba - ko Rothseer odpre portal, bo umetni mraz preprečil, da bi to kdo opazil, in njegov zapor se bo združil z zavzetim delom materijalne planote.
+</details>
 
 ### Sefek Rudar
-
-Stražar karavane Torge Ajsvin in morilec. Je duh ledu, ki je ukradel delo Sefeka. Ker zagotavlja dovolj žrtev toplote, ga Auril tolerira v svoji organizaciji. 
+<details>
+<summary>
+Stražar karavane Torge Ajsvin in morilec. Njegova žena pije v krčmi v Fort Kalt, Linda še vedno verjame, da jo je zapustil in umoril Anito.
+</summary>
+Je duh ledu, ki je ukradel telo Sefeka. Ker zagotavlja dovolj žrtev toplote, ga Auril tolerira v svoji organizaciji. 
 
 Sefek je kot zadnjo možnost rešiti svojo hči pred zmajskimi kozami poskusil skleniti pakt s hudičem - najbližji, Levistas, mu je odgovoril. Vzel je njegovo dušo in spremenil Anito v Auril. Njegovo telo je nekaj dni kasneje vstalo, ko ga je naselil duh mraza.
-
-Njegova žena pije v krčmi v Fort Kalt, Linda še vedno verjame, da jo je zapustil in umoril Anito.
+</details>
 
 ### Gospa Fort
 
@@ -156,13 +166,14 @@ V jezeru Kaltze so gigantski somi zobatci. Junaki so ujeli enega 300kg, ki so ga
 - _Hiša mraza_ - se reče mestni hiši, kjer triumvirat ceha rudarjev, reda Hermenitov in ribiških družin. V Gospodovem imenu je žrtev toplote prepovedana s kaznijo treh noči v jeći - od prihoda večne noči te kazni še nihče ni preživel.
 
 - Trgovec **Hieronim Temni Guteharte** je mlad tifling, ki je prevzel trgovino svojega očeta Ignaca Guteharta, ko se je vrnil po več letih potovanj po svetu. Preklet z vijola, skoraj črno kožo in ostrimi rogovi, ki so njegovo mamo razparali ob rojstvu, se je podal po svetu. Nazaj je prišel, ker je bilo preveč sovraštva povsod. Ampak od kar je njegov oče umrl, doma ni dosti bolje.
-
+<details>
+<summary>
   Ima dosti eksotičnega sranja, sicer za visoko ceno. 
-
+</summary>
   Skrivaj išče način, kako postati človek. 
 
   Ker ga je preklel Levistas, bo tudi proti lastnim prepričanjem pomagal njegovim agentom.
-
+</details>
 - **Teta Vela Fruhtenlajben** je vilinka, stara, čarovnica zdravilka. Živi na obrobju mesta.
 
 #### Blak Kastl, trdnjava junakov
