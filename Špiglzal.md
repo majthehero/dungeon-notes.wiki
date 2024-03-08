@@ -318,12 +318,20 @@ Sefek spizdil dalje, stopinje se izgubijo v gostem smrečju. Pri ognjišču je z
 
 > Odšel na Altšpijk na mesečni zmenek. --SK, za L
 
+## Session 10 - spet po dolgi pavzi
+
+Sledili sefeku skozi gozd. Aktivni bili Atlas (tekel pred ostalimi in sefeka ujel po tro dnevnem šprintu),
+Gib in Rothseer (oba sta zaostala, izmučena), ampak na koncu so skupaj ubili Sefeka, ki je z Atlasom padel z neba na junake.
+
+Sefekovi ostanki so bili: oba prstana poročna (vdovec), roka (čudno znamenje na dlani), uničeni scrolsi.
+
 Opcije:
 
-- Vindštil - dva dni, s karavano 3. Še neobiskano mesto.
-- Abymbra - dan hoje v drugo stran, s karavano 2. Tukaj je še vedno vhod v Podtemo. 
-- Fort Kalt - 4 dni, s karavano 8, kastl Blak
-- Fort Nord - 5 dni, s karavano 8, idk zakaj
-- Altšpijk?
+- *Altšpijk* - skoraj tam.
+- Vindštil - teden dni. Še neobiskano mesto.
+- Abymbra - 8-10 dni. Tukaj je še vedno vhod v Podtemo. 
+- Fort Kalt - 2 tedna, kastl Blak, tukaj je tudi karavana.
+- Fort Nord - 2 tedna+
+
 
 Sledimo Sefeku proti Altšpijku. 
