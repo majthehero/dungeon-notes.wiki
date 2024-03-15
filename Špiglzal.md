@@ -105,6 +105,10 @@ Sefek je kot zadnjo možnost rešiti svojo hči pred zmajskimi kozami poskusil s
 
 Dvergarski trgovka, ki vodi karavano Torgg med Podtemo in mesti Špiglzala. Sefek je njen zaposlen. Pogosto lahko Torgo najdemo pri stolpu Abymbra, kjer je vhod v Podtemo. Trguje šardalin za premog, hrano. Brez njenega premoga Špiglzal najbrž ne bi bil več naseljen.
 
+### Trgovec Krabovog
+
+Goblin trgovec, ki vodi karavano s sirom iz Altšpijka pred Vindštil in krog po dolini Špiglzal. Nazadnje so ga pretepli in oropali prebivalci Vindštila, in se je moral vrniti v Altšpijk. Na poti nazaj so ga pospremili junaki, ki jim je dal nekaj sira v zameno za varno spremstvo.
+
 ## Lokacije
 
 ### Vindštil
@@ -202,11 +206,20 @@ Je v resnici starodaven vhod v podzemlje, ki so ga postavili škrati v davnih č
 
 <details><summary>DM</summary>
 Ker je pred kratkim nekdo razbil vloženo mindflayer ličinko, so  nižji nivoji in cesta v temo kolonizirani. Tukaj so predvsem svirneblinflayerji/mozgrizkeni in gnomflayerji. Če jih junaki ne bodo iztrebili, bo to še problem - imajo strateško lokacijo, materiale in znanje.
-</summary>
+</details>
 
 ### Altšpijk
 
 Tam so škratje kopali pregloboko in naleteli na pradavno elementalno magijo, ki jih je pozebla do izginotja. Danes je to globoka in razvejana temnica, polna skrivnosti, ki so se tam nabirale prek stoletij. Raziskovalci si v splošnem ne upajo prav globoko zaradi kombinacije drsečega ledu, smrtnega mraza in splošne nevarnosti. Govorijo o mrtvih, uročenih in drugače iznakaženih pošastih.
+
+* trenutno v ostankih mesta blizu vhoda s strani Vindštila bivajo necivilizirani in tisti iz Podzemlja
+* obisk razkrije:
+  1. nivo je stražnica, polna močno oboroženih trolov, hobgoblinov, in dvergarjev
+  2. nivo je tržnica, tukaj so izpostave trgovcev, kovačev, alkemistov, magov in žganjekuhov
+  3. nivo je širok in razmrežen, tukaj so bivalni prostori, delavnice, jedilnice
+  4. nivo gosti dve veliki pivnici, medsebojna konkurenca še v dobrih starih časih
+  5. nivo gosti Tempelje Glasnega Gozóga, Prvega Barda
+* Trgovec Krabovog ima svojega podjetja izpostavo tudi na marketu. Prodaja sir, seveda.
 
 ## Drugo
 
