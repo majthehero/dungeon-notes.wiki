@@ -216,10 +216,17 @@ Tam so škratje kopali pregloboko in naleteli na pradavno elementalno magijo, ki
 * obisk razkrije:
   1. nivo je stražnica, polna močno oboroženih trolov, hobgoblinov, in dvergarjev
   2. nivo je tržnica, tukaj so izpostave trgovcev, kovačev, alkemistov, magov in žganjekuhov
-  3. nivo je širok in razmrežen, tukaj so bivalni prostori, delavnice, jedilnice
-  4. nivo gosti dve veliki pivnici, medsebojna konkurenca še v dobrih starih časih
+    * Sendvičarna Blisterfit
+    * Sirno Slinjenje Kravoboga
+    * Napoji in Uroki Vešče Vialineje
+    * Sužnjetrgovci Dvergarskih Mojstrov
+    * Torgin Tunelski Sklad - nikogar tam, moral bi biti Sefek
+  3. nivo je širok in razmrežen, tukaj so bivalni prostori, delavnice, jedilnice, gobje farme
+  4. nivo gosti dve veliki pivnici, medsebojna konkurenca še v dobrih starih časih, gobje farme
   5. nivo gosti Tempelje Glasnega Gozóga, Prvega Barda
+  6. nivo in nižje - večinoma pomrznjeno, redki prehodi odprti naprej v globine širšega Podzemlja.
 * Trgovec Krabovog ima svojega podjetja izpostavo tudi na marketu. Prodaja sir, seveda.
+
 
 ## Drugo
 
